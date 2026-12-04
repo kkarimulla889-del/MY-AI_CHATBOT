@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">AnswerBot</string>
+    <string name="welcome_title">Ask anything, get answers instantly</string>
+    <string name="welcome_subtitle">From quick facts and math breakdowns to code, writing, and photo questions — AnswerBot is ready.</string>
+    <string name="input_hint">Ask any question…</string>
+    <string name="new_chat">New question</string>
+    <string name="history_title">Recent Questions</string>
+    <string name="no_history">No saved conversations yet. Ask your first question!</string>
+    <string name="attach_photo">Attach photo</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="send_question">Send question</string>
+    <string name="stop_speaking">Stop reading aloud</string>
+    <string name="speak_answer">Read answer aloud</string>
+    <string name="copy_answer">Copy answer</string>
+    <string name="regenerate_answer">Regenerate answer</string>
+    <string name="copied_snackbar">Answer copied to clipboard</string>
+    <string name="delete_conversation">Delete conversation</string>
+    <string name="open_history">Open conversation history</string>
+    <string name="answer_style">Answer style</string>
+    <string name="auto_speak_label">Auto-speak answers</string>
+    <string name="thinking_status">Thinking…</string>
+    <string name="retry">Retry</string>
+    <string name="bot_avatar_desc">AnswerBot assistant avatar</string>
+    <string name="attached_photo_desc">Attached question photo</string>
+</resources>

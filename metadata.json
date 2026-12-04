@@ -1,0 +1,6 @@
+{
+  "name": "AnswerBot",
+  "description": "An AI question-answering assistant powered by Gemini that automatically answers questions with real-time streaming responses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
